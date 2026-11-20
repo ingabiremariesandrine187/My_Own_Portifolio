@@ -11,11 +11,7 @@ export default function ThemeToggle() {
       onClick={toggle}
       aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
       title={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
-      className="relative w-10 h-10 rounded-full flex items-center justify-center
-                 border border-[var(--border)] bg-[var(--bg-card)]
-                 hover:border-[var(--amber)] hover:bg-[var(--amber-glow)]
-                 transition-all duration-300 hover:scale-110 active:scale-95
-                 focus-visible:outline-2 focus-visible:outline-[var(--amber)]"
+      className="relative w-10 h-10 rounded-full flex items-center justify-center border border-[var(--border)] bg-[var(--bg-card)] hover:border-[var(--amber)] hover:bg-[var(--amber-glow)] transition-all duration-300 hover:scale-110 active:scale-95 focus-visible:outline-2 focus-visible:outline-[var(--amber)]"
     >
       {/* Moon — shown in dark mode */}
       <span

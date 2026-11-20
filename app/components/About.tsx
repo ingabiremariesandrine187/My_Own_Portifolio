@@ -92,9 +92,21 @@ export default function About() {
               experience to deliver exceptional user experiences backed by solid architecture.
             </p>
 
+            <p data-reveal="left" data-delay="150" className="text-[var(--text-secondary)] text-lg leading-relaxed">
+              I participated in the{' '}
+              <span className="text-[var(--text-primary)] font-semibold">AI for Public Good Hackathon</span>,
+              and our team was the best among all teams for that project, selected to represent our country.
+            </p>
+
             {/* Timeline */}
             <div className="space-y-6 pt-4">
               {[
+                {
+                  period: 'Hackathon',
+                  title: 'AI for Public Good Hackathon',
+                  sub: 'Best team among all — selected to represent our country',
+                  active: true,
+                },
                 {
                   period: '2023 – Present',
                   title: 'Full Stack Developer',
